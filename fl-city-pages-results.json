@@ -1,0 +1,41 @@
+{
+  "success": [
+    {
+      "city": "Miami",
+      "state": "Florida",
+      "stateCode": "FL",
+      "areaCode": "305",
+      "cmsId": 8
+    },
+    {
+      "city": "Tampa",
+      "state": "Florida",
+      "stateCode": "FL",
+      "areaCode": "813",
+      "cmsId": 10
+    },
+    {
+      "city": "Orlando",
+      "state": "Florida",
+      "stateCode": "FL",
+      "areaCode": "407",
+      "cmsId": 9
+    },
+    {
+      "city": "Jacksonville",
+      "state": "Florida",
+      "stateCode": "FL",
+      "areaCode": "904",
+      "cmsId": 7
+    },
+    {
+      "city": "Fort Lauderdale",
+      "state": "Florida",
+      "stateCode": "FL",
+      "areaCode": "954",
+      "cmsId": 6
+    }
+  ],
+  "failed": [],
+  "timestamp": "2025-12-05T12:51:18.292Z"
+}

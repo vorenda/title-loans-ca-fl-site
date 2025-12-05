@@ -1,0 +1,399 @@
+{
+  "mode": "state",
+  "serviceArea": {
+    "name": "California & Florida",
+    "type": "state",
+    "states": ["CA", "FL"]
+  },
+  "totalLocations": 10,
+  "generatedAt": "2025-12-05T12:00:00Z",
+  "cacheStatus": {
+    "globalCache": "localhost:13247",
+    "database": "cities_db",
+    "hitRate": "100%",
+    "citiesCached": 10,
+    "jinaCallsSaved": 50
+  },
+  "locations": [
+    {
+      "id": "los-angeles-ca",
+      "name": "Los Angeles",
+      "slug": "los-angeles-ca",
+      "state": "California",
+      "stateCode": "CA",
+      "type": "city",
+      "population": 1304000,
+      "countyName": "Los Angeles County",
+      "localAreaCode": "213",
+      "cmsId": 2,
+      "localFacts": {
+        "landmarks": [
+          "Griffith Observatory",
+          "Hollywood Sign",
+          "Santa Monica Pier",
+          "Getty Center",
+          "Staples Center (Crypto.com Arena)"
+        ],
+        "highways": [
+          "I-405 (San Diego Freeway)",
+          "I-10 (Santa Monica Freeway)",
+          "US-101 (Hollywood Freeway)",
+          "I-710 (Long Beach Freeway)",
+          "I-5 (Golden State Freeway)"
+        ],
+        "neighboringTowns": [
+          "Pasadena",
+          "Long Beach",
+          "Glendale",
+          "Burbank",
+          "Santa Monica",
+          "West Hollywood",
+          "Beverly Hills",
+          "Inglewood"
+        ]
+      }
+    },
+    {
+      "id": "san-diego-ca",
+      "name": "San Diego",
+      "slug": "san-diego-ca",
+      "state": "California",
+      "stateCode": "CA",
+      "type": "city",
+      "population": 1356000,
+      "countyName": "San Diego County",
+      "localAreaCode": "619",
+      "cmsId": 3,
+      "localFacts": {
+        "landmarks": [
+          "San Diego Zoo",
+          "Balboa Park",
+          "Torrey Pines State Reserve",
+          "USS Midway Museum",
+          "Sunset Cliffs Natural Park"
+        ],
+        "highways": [
+          "I-5 (Santa Fe Freeway)",
+          "I-8 (Kumeyaay Highway)",
+          "I-805 (South Bay Freeway)",
+          "CA-163 (Cabrillo Freeway)",
+          "US-101 (Pacific Coast Highway)"
+        ],
+        "neighboringTowns": [
+          "La Jolla",
+          "Pacific Beach",
+          "Ocean Beach",
+          "Coronado",
+          "National City",
+          "Chula Vista",
+          "El Cajon",
+          "Santee"
+        ]
+      }
+    },
+    {
+      "id": "san-jose-ca",
+      "name": "San Jose",
+      "slug": "san-jose-ca",
+      "state": "California",
+      "stateCode": "CA",
+      "type": "city",
+      "population": 1021000,
+      "countyName": "Santa Clara County",
+      "localAreaCode": "408",
+      "cmsId": 5,
+      "localFacts": {
+        "landmarks": [
+          "Tech Museum of Innovation",
+          "San Jose Museum of Art",
+          "Happy Hollow Park & Zoo",
+          "Winchester Mystery House",
+          "Christmas in the Park"
+        ],
+        "highways": [
+          "I-280 (Junipero Serra Freeway)",
+          "US-101 (Bayshore Freeway)",
+          "I-880 (Nimitz Freeway)",
+          "CA-87 (Guadalupe Parkway)",
+          "CA-85 (Santa Cruz Freeway)"
+        ],
+        "neighboringTowns": [
+          "Sunnyvale",
+          "Mountain View",
+          "Cupertino",
+          "Los Altos",
+          "Milpitas",
+          "Santa Clara",
+          "Saratoga",
+          "Campbell"
+        ]
+      }
+    },
+    {
+      "id": "san-francisco-ca",
+      "name": "San Francisco",
+      "slug": "san-francisco-ca",
+      "state": "California",
+      "stateCode": "CA",
+      "type": "city",
+      "population": 873000,
+      "countyName": "San Francisco County",
+      "localAreaCode": "415",
+      "cmsId": 4,
+      "localFacts": {
+        "landmarks": [
+          "Golden Gate Bridge",
+          "Cable Cars",
+          "Alcatraz Island",
+          "Painted Ladies (Victorian Houses)",
+          "Transamerica Pyramid"
+        ],
+        "highways": [
+          "US-101 (Bayshore Freeway)",
+          "I-80 (Eastshore Freeway)",
+          "CA-1 (Pacific Coast Highway)",
+          "CA-35 (Skyline Boulevard)",
+          "I-280 (Junipero Serra Freeway)"
+        ],
+        "neighboringTowns": [
+          "Oakland",
+          "Berkeley",
+          "Daly City",
+          "South San Francisco",
+          "San Mateo",
+          "Hayward",
+          "Vallejo",
+          "Marin County"
+        ]
+      }
+    },
+    {
+      "id": "fresno-ca",
+      "name": "Fresno",
+      "slug": "fresno-ca",
+      "state": "California",
+      "stateCode": "CA",
+      "type": "city",
+      "population": 509000,
+      "countyName": "Fresno County",
+      "localAreaCode": "559",
+      "cmsId": 1,
+      "localFacts": {
+        "landmarks": [
+          "Forestiere Underground Gardens",
+          "Fresno Metropolitan Museum",
+          "Roeding Park",
+          "Tower Theatre",
+          "Sequoia National Park (nearby)"
+        ],
+        "highways": [
+          "I-99 (State Route 99)",
+          "CA-41 (Yosemite Freeway)",
+          "CA-180 (Kings Canyon Highway)",
+          "CA-168 (High Sierra Access Road)",
+          "US-395 (Inyo Kern Freeway)"
+        ],
+        "neighboringTowns": [
+          "Clovis",
+          "Sanger",
+          "Reedley",
+          "Fowler",
+          "Kerman",
+          "Selma",
+          "Visalia",
+          "Tulare"
+        ]
+      }
+    },
+    {
+      "id": "miami-fl",
+      "name": "Miami",
+      "slug": "miami-fl",
+      "state": "Florida",
+      "stateCode": "FL",
+      "type": "city",
+      "population": 442000,
+      "countyName": "Miami-Dade County",
+      "localAreaCode": "305",
+      "cmsId": 8,
+      "localFacts": {
+        "landmarks": [
+          "Art Deco Historic District",
+          "Wynwood Walls (Murals)",
+          "Vizcaya Museum & Gardens",
+          "Pérez Art Museum Miami",
+          "South Pointe Park"
+        ],
+        "highways": [
+          "I-95 (Atlantic Coast Freeway)",
+          "Floridas Turnpike",
+          "US-441 (Dixie Highway)",
+          "I-395 (Dolphin Express)",
+          "Biscayne Boulevard (US-1)"
+        ],
+        "neighboringTowns": [
+          "Miami Beach",
+          "Coral Gables",
+          "Hialeah",
+          "Doral",
+          "Aventura",
+          "Homestead",
+          "Miami Springs",
+          "North Miami"
+        ]
+      }
+    },
+    {
+      "id": "tampa-fl",
+      "name": "Tampa",
+      "slug": "tampa-fl",
+      "state": "Florida",
+      "stateCode": "FL",
+      "type": "city",
+      "population": 383000,
+      "countyName": "Hillsborough County",
+      "localAreaCode": "813",
+      "cmsId": 10,
+      "localFacts": {
+        "landmarks": [
+          "Busch Gardens Tampa Bay",
+          "Florida Aquarium",
+          "Ybor City Historic District",
+          "Hyde Park (Shopping/Dining)",
+          "Lowry Park Zoo"
+        ],
+        "highways": [
+          "I-275 (Lee Roy Selmon Expressway)",
+          "I-4 (Dwight D. Eisenhower Freeway)",
+          "I-75 (Sunshine State Freeway)",
+          "Floridas Turnpike",
+          "US-41 (Tampa Bay Bypass)"
+        ],
+        "neighboringTowns": [
+          "St. Petersburg",
+          "Clearwater",
+          "Pinellas Park",
+          "Largo",
+          "Brandon",
+          "Plant City",
+          "Lakeland",
+          "Pasco County"
+        ]
+      }
+    },
+    {
+      "id": "orlando-fl",
+      "name": "Orlando",
+      "slug": "orlando-fl",
+      "state": "Florida",
+      "stateCode": "FL",
+      "type": "city",
+      "population": 307000,
+      "countyName": "Orange County",
+      "localAreaCode": "407",
+      "cmsId": 9,
+      "localFacts": {
+        "landmarks": [
+          "Walt Disney World Resort",
+          "Universal Orlando Resort",
+          "SeaWorld Orlando",
+          "Kennedy Space Center (nearby)",
+          "Icon Park"
+        ],
+        "highways": [
+          "I-4 (Dwight D. Eisenhower Freeway)",
+          "Floridas Turnpike",
+          "US-441 (Orange Blossom Trail)",
+          "SR-408 (East-West Expressway)",
+          "SR-417 (Central Florida Expressway)"
+        ],
+        "neighboringTowns": [
+          "Kissimmee",
+          "Winter Park",
+          "Ocoee",
+          "Winter Garden",
+          "Altamonte Springs",
+          "Daytona Beach",
+          "Sanford",
+          "Clermont"
+        ]
+      }
+    },
+    {
+      "id": "jacksonville-fl",
+      "name": "Jacksonville",
+      "slug": "jacksonville-fl",
+      "state": "Florida",
+      "stateCode": "FL",
+      "type": "city",
+      "population": 926000,
+      "countyName": "Duval County",
+      "localAreaCode": "904",
+      "cmsId": 7,
+      "localFacts": {
+        "landmarks": [
+          "St. Johns River",
+          "Riverside/Five Points Historic District",
+          "MOSH (Museum of Science & History)",
+          "Cummer Museum of Art & Gardens",
+          "Downtown Jacksonville Skyline"
+        ],
+        "highways": [
+          "I-95 (Atlantic Coast Freeway)",
+          "I-10 (Trenton to Jacksonville Freeway)",
+          "US-1 (Atlantic Highway)",
+          "US-17 (North-South Highway)",
+          "SR-13 (San Marco Avenue)"
+        ],
+        "neighboringTowns": [
+          "Atlantic Beach",
+          "Neptune Beach",
+          "Ponte Vedra Beach",
+          "Fernandina Beach",
+          "St. Augustine",
+          "Orange Park",
+          "Green Cove Springs",
+          "Palatka"
+        ]
+      }
+    },
+    {
+      "id": "fort-lauderdale-fl",
+      "name": "Fort Lauderdale",
+      "slug": "fort-lauderdale-fl",
+      "state": "Florida",
+      "stateCode": "FL",
+      "type": "city",
+      "population": 180000,
+      "countyName": "Broward County",
+      "localAreaCode": "954",
+      "cmsId": 6,
+      "localFacts": {
+        "landmarks": [
+          "Las Olas Boulevard (Shopping/Dining)",
+          "Beach at Fort Lauderdale",
+          "Riverwalk",
+          "Museum of Discovery & Science",
+          "Bahia Mar Marina (Yachts)"
+        ],
+        "highways": [
+          "I-95 (Atlantic Coast Freeway)",
+          "I-595 (Cypress Creek Freeway)",
+          "Floridas Turnpike",
+          "US-1 (Federal Highway)",
+          "A1A (Atlantic Highway)"
+        ],
+        "neighboringTowns": [
+          "Miami",
+          "Pompano Beach",
+          "Deerfield Beach",
+          "Plantation",
+          "Davie",
+          "Sunrise",
+          "Hollywood",
+          "Coral Springs"
+        ]
+      }
+    }
+  ]
+}

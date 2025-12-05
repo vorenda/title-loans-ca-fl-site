@@ -1,0 +1,55 @@
+{
+  "success": [],
+  "failed": [
+    {
+      "city": "Fresno",
+      "state": "California",
+      "stateCode": "CA"
+    },
+    {
+      "city": "Los Angeles",
+      "state": "California",
+      "stateCode": "CA"
+    },
+    {
+      "city": "San Diego",
+      "state": "California",
+      "stateCode": "CA"
+    },
+    {
+      "city": "San Francisco",
+      "state": "California",
+      "stateCode": "CA"
+    },
+    {
+      "city": "San Jose",
+      "state": "California",
+      "stateCode": "CA"
+    },
+    {
+      "city": "Fort Lauderdale",
+      "state": "Florida",
+      "stateCode": "FL"
+    },
+    {
+      "city": "Jacksonville",
+      "state": "Florida",
+      "stateCode": "FL"
+    },
+    {
+      "city": "Miami",
+      "state": "Florida",
+      "stateCode": "FL"
+    },
+    {
+      "city": "Orlando",
+      "state": "Florida",
+      "stateCode": "FL"
+    },
+    {
+      "city": "Tampa",
+      "state": "Florida",
+      "stateCode": "FL"
+    }
+  ]
+}
